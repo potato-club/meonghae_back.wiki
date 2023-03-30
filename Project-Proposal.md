@@ -72,3 +72,4 @@ Q&A, 고객센터 | Q&A 이메일 |  
 >     - CircuitBreaker + Resilience4J - 분산 추적 시각화 툴
 
 <h2>기술 스택 및 구성도</h2>
+2023/03/30 회의록 - https://github.com/potato-club/meonghae.wiki.git
