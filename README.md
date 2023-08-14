@@ -26,6 +26,7 @@
 > - Ubuntu + Nginx - 서버 컴퓨터 환경
 > - MySQL - 기본 데이터베이스
 > - AWS RDS - 클라우드 데이터베이스
+> - Firebase ( + RabbitMQ ) - 알림 기능을 위한 데이터베이스
 > - Spring Data JPA + QueryDsl - Type ORM 기술
 > - Docker - 배포를 위한 컨테이너 가상화
 > - RabbitMQ (Message Queue) - 데이터 동기화
