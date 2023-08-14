@@ -13,8 +13,6 @@
 
 <h2>기술 스택 및 구성도</h2>
 
-![image](https://user-images.githubusercontent.com/83578248/226164802-223385ac-fa5e-4f15-800b-d072b8452cfa.png)
-
 <br/>
 
 > ### 프론트
