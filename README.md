@@ -43,14 +43,18 @@
     
     ![image](https://github.com/potato-club/meonghae_back/assets/83578248/8e16ad2e-726c-45da-9f94-f01bdbe9fe97)
     
-- LoginScreen
 - SelectScreen & RegisterScreen
+    - 유저 정보는 User Service 에서, 펫 정보는 Profile Service 에서 저장 & 관리함.
         
-    ![image](https://github.com/potato-club/meonghae_back/assets/83578248/b57b5253-df8b-48e4-82d7-7c31fee2ad43)
+        ![image](https://github.com/potato-club/meonghae_back/assets/83578248/b57b5253-df8b-48e4-82d7-7c31fee2ad43)
         
 - VideoPlayerScreen & MainScreen
+    - 메인페이지에선 크게 3가지로 나뉨
+        - User Service : 내 프로필 정보를 불러옴.
+        - Community Service : 각 게시판의 인기글들을 모아 출력함.
+        - Profile Service : 내가 등록한 펫들의 프로필들을 불러옴.
         
-    ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
+            ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
         
 - CalendarScreen (Profile Service)
     - 애완동물 관련 일정 등록 및 확인 가능
