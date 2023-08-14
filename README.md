@@ -11,6 +11,31 @@
 ### 프로젝트 구성도
 > ![1차 배포 구성도](https://github.com/potato-club/meonghae_back/assets/100738591/8988958e-4906-44bc-a8c0-100103b38e75)
 
+<h2>기술 스택 및 구성도</h2>
+
+![image](https://user-images.githubusercontent.com/83578248/226164802-223385ac-fa5e-4f15-800b-d072b8452cfa.png)
+
+<br/>
+
+> ### 프론트
+> - Flutter - 프레임 워크
+> - Dio - API 통신 라이브러리
+> - Provider - 전역 상태 관리 라이브러리
+> ### 백
+> - Spring Framework
+>    - Spring Boot - 스프링 기반 프레임워크
+>    - Spring Cloud - MSA 구성 지원 프레임워크
+> - Ubuntu + Nginx - 서버 컴퓨터 환경
+> - MySQL - 기본 데이터베이스
+> - AWS RDS - 클라우드 데이터베이스
+> - Spring Data JPA + QueryDsl - Type ORM 기술
+> - Docker - 배포를 위한 컨테이너 가상화
+> - RabbitMQ (Message Queue) - 데이터 동기화
+> - Jenkins ( CI / CD ) - 자동화 배포
+> - 모니터링
+>     - Prometheous + Grafana - 통계 시각화 툴
+>     - CircuitBreaker + Resilience4J - 분산 추적 시각화 툴
+
 <br/>
 
 ## 🪄 서비스 핵심 기능
