@@ -71,7 +71,7 @@
             - 내가 등록한 펫들의 프로필들을 불러옴.
             - 현재로부터 가장 가까운 순으로 15개의 일정들을 불러옴.
         
-                ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
+        ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
         
 - CalendarScreen (Profile Service)
     - 애완동물 관련 일정 등록 및 확인 가능
