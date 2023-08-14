@@ -46,14 +46,10 @@
     
 - LoginScreen
 - SelectScreen & RegisterScreen
-    - SelectScreen → 애완동물 여부 정보 획득
-    - RegisterScreen → 유저와 애완동물 정보 입력
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/b57b5253-df8b-48e4-82d7-7c31fee2ad43)
         
 - VideoPlayerScreen & MainScreen
-    - VideoPlayerScreen → 짧은 인트로 영상 재생 후 MainScreen으로 이동
-    - MainScreen → 유저와 애완동물의 일부 정보  일정 · 게시글 미리보기
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
         
