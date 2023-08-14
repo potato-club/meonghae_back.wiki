@@ -67,9 +67,11 @@
     - 메인페이지에선 크게 3가지로 나뉨
         - User Service : 내 프로필 정보를 불러옴.
         - Community Service : 각 게시판의 인기글들을 모아 출력함.
-        - Profile Service : 내가 등록한 펫들의 프로필들을 불러옴.
+        - Profile Service 
+            - 내가 등록한 펫들의 프로필들을 불러옴.
+            - 현재로부터 가장 가까운 순으로 15개의 일정들을 불러옴.
         
-            ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
+                ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
         
 - CalendarScreen (Profile Service)
     - 애완동물 관련 일정 등록 및 확인 가능
