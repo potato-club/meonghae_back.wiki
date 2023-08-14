@@ -33,7 +33,6 @@
 > - Jenkins ( CI / CD ) - 자동화 배포
 > - 모니터링
 >     - Prometheous + Grafana - 통계 시각화 툴
->     - CircuitBreaker + Resilience4J - 분산 추적 시각화 툴
 
 <br/>
 
