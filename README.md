@@ -46,11 +46,11 @@
 - LoginScreen
 - SelectScreen & RegisterScreen
         
-        ![image](https://github.com/potato-club/meonghae_back/assets/83578248/b57b5253-df8b-48e4-82d7-7c31fee2ad43)
+    ![image](https://github.com/potato-club/meonghae_back/assets/83578248/b57b5253-df8b-48e4-82d7-7c31fee2ad43)
         
 - VideoPlayerScreen & MainScreen
         
-        ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
+    ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
         
 - CalendarScreen (Profile Service)
     - 애완동물 관련 일정 등록 및 확인 가능
