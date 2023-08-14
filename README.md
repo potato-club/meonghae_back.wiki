@@ -40,7 +40,7 @@
 ### Front
 ### Screen UI
 
-- Kakao 소셜 로그인 구현
+- Kakao 소셜 로그인 구현 (User Service)
     
     ![image](https://github.com/potato-club/meonghae_back/assets/83578248/8e16ad2e-726c-45da-9f94-f01bdbe9fe97)
     
@@ -57,17 +57,17 @@
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/e6c6a9d6-e898-49e5-b044-66a875eadbbe)
         
-- CalendarScreen
+- CalendarScreen (Profile Service)
     - 애완동물 관련 일정 등록 및 확인 가능
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/272c9994-1f41-4206-9839-535296b9eb7b)
         
-- PostScreen
+- PostScreen (Community Service)
     - 멍자랑 / 웃긴멍 / 실종신고 의 카테고리 별 게시글
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/171daeaf-1562-4e34-aa25-da9cc6bc6ff0)
         
-- ReviewScreen
+- ReviewScreen (Community Service)
     - 애완동물 관련 물품 리뷰 작성 및 확인 가능
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/d21d1b86-fa61-4fd2-a226-e3b0cb379289)
