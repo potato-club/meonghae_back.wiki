@@ -15,7 +15,7 @@
 
 <br/>
 
-> ### 프론트
+> ### [프론트](https://github.com/potato-club/meonghae_front)
 > - Flutter - 프레임 워크
 > - Dio - API 통신 라이브러리
 > - Provider - 전역 상태 관리 라이브러리
@@ -33,6 +33,21 @@
 > - Jenkins ( CI / CD ) - 자동화 배포
 > - 모니터링
 >     - Prometheous + Grafana - 통계 시각화 툴
+
+<br/>
+
+- **각 서비스 역할**
+>   - `Eureka Server` - MSA 환경에서 각 서비스간의 로드밸런싱 및 각 서비스의 네임을 등록하여 Gateway에서 네이밍으로 접근이 가능하도록 해주는 미들웨어 서버
+>
+>   - `Gateway Service` - 각 서비스로의 라우팅 담당 및 보안과 인증을 담당하여 접근에 대한 제어 가능
+>
+>   - `User Service` - 유저가 각 서비스로 접근할 수 있도록 토큰 발급 및 유저 정보를 관리하는 서비스
+>
+>   - `Community Service` - 게시글을 올리거나 애완용품에 대한 리뷰를 작성하는 등 각 유저간 소통을 위한 서비스
+>
+>   - `Profile Service` - 유저의 애완동물 정보 및 일정을 관리하는 서비스
+>
+>   - `AWS S3 Service` - 유저가 업로드하는 모든 종류의 이미지 파일들을 AWS S3 공간에 업로드하고 관리하는 서비스 (프로필 사진, 애완동물 사진, 게시글 사진 등)
 
 <br/>
 
@@ -58,6 +73,9 @@
         
 - CalendarScreen (Profile Service)
     - 애완동물 관련 일정 등록 및 확인 가능
+    - 해당 달의 일정을 아래 일정표에서 순서대로 확인 가능
+    - 일정을 반복하고 싶다면 설정 칸에서 원하는 주기로 반복 설정 가능
+    - 맞춰놓은 일정이 오면 알림 기능 동작
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/272c9994-1f41-4206-9839-535296b9eb7b)
         
@@ -75,21 +93,6 @@
     - FAQ(자주하는 질문) / 1:1문의 작성 및 확인 가능
                 
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/ca97aefa-2aaf-42f6-b7ee-321652ba6271)
-
-
-### Back
-- **각 서비스 역할**
->   - `Eureka Server` - MSA 환경에서 각 서비스간의 로드밸런싱 및 각 서비스의 네임을 등록하여 Gateway에서 네이밍으로 접근이 가능하도록 해주는 미들웨어 서버
->
->   - `Gateway Service` - 각 서비스로의 라우팅 담당 및 보안과 인증을 담당하여 접근에 대한 제어 가능
->
->   - `User Service` - 유저가 각 서비스로 접근할 수 있도록 토큰 발급 및 유저 정보를 관리하는 서비스
->
->   - `Community Service` - 게시글을 올리거나 애완용품에 대한 리뷰를 작성하는 등 각 유저간 소통을 위한 서비스
->
->   - `Profile Service` - 유저의 애완동물 정보 및 일정을 관리하는 서비스
->
->   - `AWS S3 Service` - 유저가 업로드하는 모든 종류의 이미지 파일들을 AWS S3 공간에 업로드하고 관리하는 서비스 (프로필 사진, 애완동물 사진, 게시글 사진 등)
 
 <br/>
 
