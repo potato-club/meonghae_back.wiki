@@ -103,13 +103,16 @@
 - PostScreen (Community Service)
     - 멍자랑 / 웃긴멍 / 실종신고 의 카테고리 별 게시글
     - 각 게시글에는 좋아요와 댓글 작성 가능 (댓글은 대댓글까지 가능함)
+    - 본인이 작성한 게시글이나 댓글에 댓글이 달릴 시 알림 기능 동작
     - 게시글은 20개씩 조회되며 무한스크롤로 추가 조회 가능
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/171daeaf-1562-4e34-aa25-da9cc6bc6ff0)
         
 - ReviewScreen (Community Service)
     - 애완동물 관련 물품 리뷰 작성 및 확인 가능
-    - 
+    - 카탈로그별 리뷰 조회와 작성
+    - 리뷰 조회 시 제목에서의 키워드 검색과 사진 필터링 가능
+    - 리뷰는 15개씩 조회되며 무한스크롤로 추가 조회 가능
         
         ![image](https://github.com/potato-club/meonghae_back/assets/83578248/d21d1b86-fa61-4fd2-a226-e3b0cb379289)
         
