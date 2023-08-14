@@ -36,8 +36,7 @@
 
 <br/>
 
-## 🪄 서비스 핵심 기능
-### Front
+## 🪄 서비스 핵심 기능 요약
 ### Screen UI
 
 - Kakao 소셜 로그인 구현 (User Service)
